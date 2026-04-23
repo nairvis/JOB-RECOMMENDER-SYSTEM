@@ -1,0 +1,2 @@
+
+This project aims to develop a job recommendation system to address the challenges faced by companies in the recruitment process. With the increasing growth in the job market, companies receive a massive number of resumes from applicants with different fields of experience and specializations. The traditional method of classifying resumes is time-consuming, as authorities have to manually go through each resume. This process becomes complicated and inefficient due to the large volume of resumes.
